@@ -1,5 +1,5 @@
 // Kill tests: end-to-end against a RUNNING server + connector boundary.
-// Usage: BASE=https://37-midnights-cakzr.sprites.app OWNER_TOKEN=... node scripts/kill-tests.mjs
+// Usage: BASE=https://37-midnights-cau7r.sprites.app OWNER_TOKEN=... node scripts/kill-tests.mjs
 // NOT_CONFIGURED is reported as BLOCKED, never as a pass.
 const BASE = (process.env.BASE || 'http://localhost:8080').replace(/\/$/, '');
 const TOKEN = process.env.OWNER_TOKEN || '';
