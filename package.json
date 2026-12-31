@@ -1,0 +1,13 @@
+{
+  "name": "37-midnights",
+  "private": true,
+  "scripts": {
+    "kill-tests": "node scripts/kill-tests.mjs",
+    "start": "node server.mjs",
+    "test": "node --test",
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
