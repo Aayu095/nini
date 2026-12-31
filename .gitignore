@@ -16,7 +16,8 @@ app/
 qa/
 web/qa/
 art/
-assets/
+assets/*
+!assets/nini-world.webp
 *.tsbuildinfo
 !web/public/art/
 !web/public/art/**
