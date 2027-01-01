@@ -18,7 +18,7 @@
 
 ## 💌 The problem, in one line
 
-> My friends live in different countries, and we forget each other's dates. I built Nini so nobody's big day starts forgotten.
+> My friends now live in different countries, their midnights come at different times, and somewhere between distance and busy days, we forget each other's dates. I built Nini so nobody's big day starts forgotten.
 
 ## 🌙 One night with Nini
 
